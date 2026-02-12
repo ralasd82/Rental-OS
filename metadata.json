@@ -1,0 +1,5 @@
+{
+  "name": "RentMaster Pro",
+  "description": "A comprehensive apartment rental management system to track units, tenants, payments, and balances.",
+  "requestFramePermissions": []
+}
